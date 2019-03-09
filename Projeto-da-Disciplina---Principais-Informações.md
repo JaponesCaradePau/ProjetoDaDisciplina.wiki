@@ -40,4 +40,4 @@ Criar uma rede social através do desenvolvimento de um aplicativo onde ele conc
 * Monitorar o consumo de recurso da infraestrutura do aplicativo
 
 ## Diagrama de Caso de uso
-![](https://photos.app.goo.gl/kkxCL54iD68Y45qj6)
+ProjetoDaDisciplina/casosDeUso - E-Services.jpg
