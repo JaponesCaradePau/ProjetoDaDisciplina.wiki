@@ -38,3 +38,6 @@ Criar uma rede social através do desenvolvimento de um aplicativo onde ele conc
 * Fazer a liberação ou restringir o acesso dos usuários ao aplicativo
 * Faturar o uso do sistema para cada usuário
 * Monitorar o consumo de recurso da infraestrutura do aplicativo
+
+## Diagrama de Caso de uso
+![Casos de Uso E-Services](https://www.dropbox.com/s/e1to1xpuku9q8sl/casosDeUso%20-%20E-Services.jpg?dl=0)
