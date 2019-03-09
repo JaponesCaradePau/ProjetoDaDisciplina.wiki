@@ -33,3 +33,8 @@ Criar uma rede social através do desenvolvimento de um aplicativo onde ele conc
 * Planejar o serviço
 * Fazer a execução do mesmo 
 * Fazer a emissão da nota fiscal
+
+**Funções que o gestor do aplicativo fará no mesmo**
+* Fazer a liberação ou restringir o acesso dos usuários ao aplicativo
+* Faturar o uso do sistema para cada usuário
+* Monitorar o consumo de recurso da infraestrutura do aplicativo
