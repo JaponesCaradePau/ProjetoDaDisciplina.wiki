@@ -1,0 +1,35 @@
+# Criadores do projeto 
+## Stefano Dottori & Bianca Martins
+
+
+## Objetivo do projeto
+
+Criar uma rede social através do desenvolvimento de um aplicativo onde ele concentrará pessoas que fornecem serviços de reparo pra a casa ou escritório do usuário do aplicativo utilizando também uma pessoa que fará o meio de campo entre o cliente e o prestador de serviço.
+
+### Principais Funcionalidades
+**Permitir que o usuário(Cliente) de nosso aplicativo consiga:**
+* Procurar o serviço necessário
+* Selecionar o serviço
+* Negociar o serviço
+* Contratar o serviço
+* Monitorar a execução do serviço
+* Fazer o pagamento do serviço
+* Avaliar o serviço prestado
+
+**Funções que o agenciador fará no aplicativo**
+* Oferecer o serviço do prestador
+* Fazer a negociação do mesmo
+* Procurar fornecedores de serviços 
+* Selecionar fornecedores de serviços
+* Contratar fornecedores de serviço
+* Planejar o serviço
+* Monitorar a execução dos serviços solicitados 
+* Avisar o cliente, como está o andamento do serviço
+* Emitir a nota fiscal do serviço executado
+* Fazer o pagamento ao fornecedores de serviço
+
+**Funções que o prestador de serviços fará no aplicativo**
+* Oferecer serviços de seu expertise
+* Planejar o serviço
+* Fazer a execução do mesmo 
+* Fazer a emissão da nota fiscal
