@@ -41,3 +41,5 @@ Criar uma rede social através do desenvolvimento de um aplicativo onde ele conc
 
 ## Diagrama de Caso de uso
 ![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/casosDeUso%20-%20E-Services.jpg)
+
+## Diagrama de Classes
