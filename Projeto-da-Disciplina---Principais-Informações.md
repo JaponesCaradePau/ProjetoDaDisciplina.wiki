@@ -43,3 +43,14 @@ Criar uma rede social através do desenvolvimento de um aplicativo onde ele conc
 ![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/casosDeUso%20-%20E-Services.jpg)
 
 ## Diagrama de Classes
+![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/diagramaDeClasses%20-%20E-Services.jpg)
+
+Os padrões de análise utilizados foram:
+* Padrão de Análise Party
+* * Foi utilizado para definir quais são as pessoas e/ou organizações responsáveis pelas informações no aplicativo
+
+* Padrão de análise Accountability
+* * Foi utilizado para definir as responsabilidades de cada um dos utilizadores do aplicativo
+
+*Padrão de análise Organization Structure
+* * Foi utilizado para definir qual será a estrutura definida no aplicativo 
