@@ -1,5 +1,5 @@
 # Criadores do projeto 
-## Stefano Dottori & Bianca Martins
+## Stefano Dottori, Bianca Martins & Sasha Ileana
 
 
 ## Objetivo do projeto
