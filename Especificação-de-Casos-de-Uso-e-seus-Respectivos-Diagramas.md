@@ -15,10 +15,10 @@ Bianca Martins, Stefano Dottori & Sasha Ilana
  ### Especificação Caso de Uso Afiliação Prestador de Serviço
 | Objetivo  |  Requisitos | Ator | Prioridade | Pre-condição  | Criticidade | Fluxo Principal |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Permitir que o cliente se afilie no serviço da E-Services | - | Cliente | Alta | - | Alta | Após cadastro do cliente no sistema são liberadas as seguintes opções : - Procurar Serviço, - Negociar Serviço, Contratar Serviço, - Monitorar Serviço, Pagar Serviço, - Avaliar Serviço | 
+| Permitir que um prestador de serviços se filie a plataforma da E-Services para oferecer seus serviços a usuários da plataforma | - | Prestador de Serviços & Cliente | Alta | - | Alta | Permitir que o prestador de serviços ofereça seu serviço fazendo a negociação do mesmo através da plataforma dando a possbilidade de o Cliente fazer a escolha e contração do prestador após orçamento aprovado e também para o prestador de serviço monitorar seu própio serviço e avisa o cliente sobre o andamento do mesmo, além de o prestador e cliente terem um canal seguro para emitir a nota fiscal por parte do fornecedor e o cliente fazer o pagamento da mesma diretamente na plataforma
 
 ### Imagem Caso de Uso Afiliação Prestador de Serviço
-![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/Or%C3%A7amento.png)
+![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/Afilia%C3%A7%C3%A3o%20Prestador%20de%20Servi%C3%A7os.png)
 
 
 
