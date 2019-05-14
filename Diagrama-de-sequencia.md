@@ -1,0 +1,1 @@
+![](https://github.com/JaponesCaradePau/ProjetoDaDisciplina/blob/master/images/diagramaSequencia.png)
